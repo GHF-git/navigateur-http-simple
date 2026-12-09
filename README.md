@@ -33,7 +33,7 @@ python3 navigateur_simple.py     # terminal 2 : le navigateur
 - lien « Page inexistante » → 404
 - `http://example.com/` → un vrai site sur Internet
 
-## Ce qui manque volontairement (voir la version complète)
+## Ce qui manque volontairement (voir `v2/` pour la version avec toutes les fonctions)
 
 Keep-Alive (on ferme la connexion à chaque requête), cache / 304, cookies, authentification, gzip, images, POST.
 
