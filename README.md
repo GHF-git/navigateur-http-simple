@@ -1,5 +1,11 @@
 # Navigateur HTTP/1.1 — version simple
 
+> **Le projet rendu est dans le dossier [`v2/`](v2/)** : navigateur complet, serveur de test, tests, vidéos et exposé
+> ([`v2/README.md`](v2/README.md) : installation et exécution).
+> Ghassen Frikha et Ayoub Ben Hamed, TD1, *Administration et sécurité des serveurs web*, ISIMS.
+>
+> La racine contient une première version minimale, gardée pour apprendre.
+
 La version **la plus simple possible** du navigateur demandé en *Administration et sécurité des serveurs web* :
 un seul fichier (`navigateur_simple.py`, ~200 lignes), sans bibliothèque HTTP.
 La version complète (cache, cookies, auth, Keep-Alive…) est dans le dépôt `GHF-git/navigateur-http`.
